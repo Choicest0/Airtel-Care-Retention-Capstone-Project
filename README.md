@@ -15,6 +15,7 @@ A Python-based capstone project analyzing customer care retention data using moc
 ## How to Run
 
 1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/Choicest0/Airtel-Care-Retention-Capstone-Project.git](https://github.com/Choicest0/Airtel-Care-Retention-Capstone-Project.git)
+   ```bash```
+   git clone <your-repo-url>
    cd Airtel-Care-Retention-Capstone-Project
+   
