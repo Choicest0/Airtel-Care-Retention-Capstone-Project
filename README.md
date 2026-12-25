@@ -12,6 +12,7 @@ A Python-based capstone project analyzing customer care retention data using moc
 - `requirements.txt` — Python dependencies
 - `pytest.ini` — Test configuration
 
+
 ## How to Run
 
 1. **Clone the repository:**
@@ -37,3 +38,14 @@ D-4. Trade-off. Using threshold_table.csv and chosen_threshold.json: how many ru
 
 
 E-4. Trade-off. Compare the two queues: what does the risk-aware order gain (churn rate, lift) and who does it push down (the 17 Low-band tickets of the urgency-only queue)? Under what business condition would you ship the urgency-only queue instead?
+## Part A: Ingestion Report
+
+Running `python ingest.py` from the repository root generates `outputs/ingest_report.json` with the following results:
+
+- **Raw rows fetched:** 3,594
+- **Unique tickets:** 3,582 (12 duplicates removed)
+- **API calls:** 82 (72 pages with data)
+- **Rate limits (429):** 9
+- **Timeouts:** 1
+- **Simulated wait time:** 19 seconds
+- **Auth failure status:** 401 (`auth_failure_retried`: `false`)
