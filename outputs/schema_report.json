@@ -1,0 +1,126 @@
+{
+  "csv_files": {
+    "agents.csv": {
+      "rows": 30,
+      "columns": [
+        "agent_id",
+        "agent_name",
+        "city",
+        "hours_before",
+        "hours_after"
+      ],
+      "column_count": 5,
+      "duplicate_rows": 0,
+      "null_counts": {}
+    },
+    "guard_tests.csv": {
+      "rows": 14,
+      "columns": [
+        "test_id",
+        "text",
+        "expected"
+      ],
+      "column_count": 3,
+      "duplicate_rows": 0,
+      "null_counts": {
+        "text": 2
+      }
+    },
+    "kb_articles.csv": {
+      "rows": 16,
+      "columns": [
+        "article_id",
+        "title",
+        "text"
+      ],
+      "column_count": 3,
+      "duplicate_rows": 0,
+      "null_counts": {}
+    },
+    "kb_questions.csv": {
+      "rows": 40,
+      "columns": [
+        "question_id",
+        "question",
+        "gold_article_id"
+      ],
+      "column_count": 3,
+      "duplicate_rows": 0,
+      "null_counts": {
+        "gold_article_id": 10
+      }
+    },
+    "monthly_usage.csv": {
+      "rows": 14400,
+      "columns": [
+        "subscriber_id",
+        "month",
+        "data_gb"
+      ],
+      "column_count": 3,
+      "duplicate_rows": 0,
+      "null_counts": {}
+    },
+    "plans.csv": {
+      "rows": 8,
+      "columns": [
+        "plan_id",
+        "plan_name",
+        "line",
+        "monthly_price_inr",
+        "data_cap_gb"
+      ],
+      "column_count": 5,
+      "duplicate_rows": 0,
+      "null_counts": {}
+    },
+    "raw_subscribers.csv": {
+      "rows": 2450,
+      "columns": [
+        "subscriber_id",
+        "name",
+        "phone",
+        "city",
+        "plan_id",
+        "contract",
+        "tenure_months",
+        "monthly_charges_inr",
+        "total_billed_inr",
+        "support_calls_30d",
+        "autopay",
+        "signup_date",
+        "last_updated",
+        "cancellation_reason",
+        "retention_offer_declined",
+        "churned"
+      ],
+      "column_count": 16,
+      "duplicate_rows": 30,
+      "null_counts": {
+        "plan_id": 5,
+        "tenure_months": 23,
+        "monthly_charges_inr": 19,
+        "support_calls_30d": 25,
+        "cancellation_reason": 2111
+      }
+    }
+  },
+  "json_files": {
+    "ticket_store.json": {
+      "type": "list",
+      "records": 3582,
+      "sample_keys": [
+        "ticket_id",
+        "subscriber_id",
+        "created_at",
+        "category",
+        "channel",
+        "priority",
+        "city",
+        "agent_id",
+        "resolution_hours",
+        "text"
+      ]
+    }
+  }
+}
